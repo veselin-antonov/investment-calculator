@@ -1,0 +1,21 @@
+<table>
+  <thead>
+    <tr>
+      <th>Year</th>
+      <th>Total Savings</th>
+      <th>Interest (Year)</th>
+      <th>Invested Capital</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (data of results; track $index) {
+      <tr>
+        <td>{{ data.year }}</td>
+        <td>{{ data.investmentValue | currency: 'EUR' }}</td>
+        <td>{{ data.interestYear | currency: 'EUR' }}</td>
+        <td>{{ data.totalInterest | currency: 'EUR' }}</td>
+        <td>{{ data.investedCapital | currency: 'EUR' }}</td>
+      </tr>
+    }
+  </tbody>
+</table>

@@ -1,0 +1,6 @@
+<app-header></app-header> <app-form (calculate)="onCalculate($event)"></app-form>
+@if (resultsData.length > 0) {
+  <app-results [results]="resultsData"></app-results>
+} @else {
+  <p class="center">Please enter some values and press "Calculate"</p>
+}
